@@ -1,0 +1,129 @@
+.hero {
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0) 0%,
+      #202530 100%
+    ),
+    linear-gradient(
+      to right,
+      #3b434e 0%,
+      #2c323c 80%,
+      #222831 100%
+    ); 
+  color: #d0d4dc;
+}
+
+.hero-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 72px 40px 24px;   
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 80px;   
+}
+
+.hero-text {
+    flex: 0 0 54%;
+}
+
+.hero-text h1 {
+    font-size: 38px;
+    font-weight: 300;
+    line-height: 1.25;
+    letter-spacing: 0.01em;
+    margin-bottom: 24px;
+    max-width: 640px;
+    margin-top: 20px; 
+}
+
+.hero-strong {
+    font-weight: 700;
+    color: #f9fafb;
+}
+
+.hello {
+    font-size: 46px;
+    display: inline-block;    
+}
+
+.hero-subtitle {
+    font-size: 32px;
+    color: #d0d4dc;
+    line-height: 1.6;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.hero-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px 40px;
+    font-size: 25px;
+    font-weight: 600;
+    border-radius: 4px;
+    border: none;           
+}
+
+.hero-btn-primary {
+    background-color: #47cf73;
+    color: #02130a;
+}
+
+.hero-btn-primary:hover {
+    background-color: #3bb865;    
+}
+
+.hero-btn-secondary {
+    background-color: #111318;
+    color: #f9fafb;
+    border: 1px solid #1f2430;
+}
+
+.hero-btn-secondary:hover {
+    background-color: #181c24;   
+}
+
+.hero-media {
+    flex: 0 0 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;  
+}
+
+.projects-label {
+    display: block;
+    font-size: 16px;
+    color: #d0d4dc;
+    font-weight: 400;
+    margin: 0 0 6px 20px;      
+}
+
+.projects-label span {
+    color: #23a9ff;
+    font-weight: 600;
+}
+
+.editor-window {
+    max-width: 720px;           
+    width: 100%;
+    border-radius: 6px;
+    box-shadow: 0 14px 20px rgba(0, 0, 0, 0.85);
+    overflow: hidden;
+}
+
+.terminal-screenshot {
+    display: block;
+    width: 110%;
+    height: auto;
+}
+
+
+
